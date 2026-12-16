@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="164" viewBox="0 0 680 164" role="img" aria-label="About Guillem">
+  <rect x="0.5" y="0.5" width="679" height="163" rx="12" fill="#181825" stroke="#313244"/>
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#a6e3a1">&gt; cat ~/about.md</text>
+  <text x="28" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#cdd6f4">Guillem (S-Gull)</text>
+  <text x="28" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a6adc8">Backend &amp; Full-Stack Engineer focused on resilient APIs, transactional SQL</text>
+  <text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a6adc8">databases (PostgreSQL, MySQL, SQL Server) &amp; reproducible Docker stacks.</text>
+  <text x="28" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#7f849c">CachyOS · Hyprland (Wayland) · SQL + MongoDB · Linux Automation</text>
+</svg>

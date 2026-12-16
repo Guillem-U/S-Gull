@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" aria-label="Production Systems">
+  <rect x="0.5" y="0.5" width="839" height="229" rx="12" fill="#181825" stroke="#313244"/>
+  <text x="28" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#cba6f7">&gt; cat ~/production-systems.log</text>
+  <text x="812" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7f849c">PRIVATE ENTERPRISE SYSTEMS</text>
+
+  <!-- Row 1: Seguros360 -->
+  <rect x="24" y="48" width="792" height="52" rx="8" fill="#11111b" stroke="#313244"/>
+  <circle cx="42" cy="66" r="4" fill="#a6e3a1"/>
+  <text x="54" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#cdd6f4">Seguros360</text>
+  <text x="150" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#89dceb">[Go · chi/v5 · pgx/v5 · Next.js PWA · PostgreSQL]</text>
+  <text x="54" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#a6adc8">Multi-tenant Insurtech: Clean Architecture, HMAC-SHA256 webhooks, atomic TxManager &amp; Excel parsing.</text>
+
+  <!-- Row 2: MiUNE -->
+  <rect x="24" y="108" width="792" height="52" rx="8" fill="#11111b" stroke="#313244"/>
+  <circle cx="42" cy="126" r="4" fill="#f9e2af"/>
+  <text x="54" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#cdd6f4">MiUNE Core</text>
+  <text x="150" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#cba6f7">[NestJS 11 · TypeORM · PHP 7.2/Zend · PostgreSQL PL/Tcl · Docker]</text>
+  <text x="54" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#a6adc8">University modernization: NestJS API coexisting with legacy PHP monoliths in a multi-container Docker stack.</text>
+
+  <!-- Row 3: Adriana & Legacy Bridges -->
+  <rect x="24" y="168" width="792" height="52" rx="8" fill="#11111b" stroke="#313244"/>
+  <circle cx="42" cy="186" r="4" fill="#94e2d5"/>
+  <text x="54" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#cdd6f4">Adriana &amp; Data Bridges</text>
+  <text x="235" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#a6e3a1">[PHP 8.2 MVC · PostgreSQL FOR UPDATE · Pytest/Playwright · Flask/pyodbc]</text>
+  <text x="54" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#a6adc8">Transactional inventory with pessimistic DB locks, E2E browser QA &amp; Access/Crystal Reports bridges.</text>
+</svg>
