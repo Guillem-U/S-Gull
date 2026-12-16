@@ -43,11 +43,6 @@
   <a href="https://github.com/Guillem-U/nominas_tailwind_electron"><img src="./assets/project-2.svg" width="48.5%" alt="nominas_tailwind_electron" /></a>
 </p>
 
-<p>
-  <a href="https://github.com/Guillem-U/myLinuxconf"><img src="./assets/project-3.svg" width="48.5%" alt="myLinuxconf" /></a>
-  <a href="https://github.com/Guillem-U/Pruebas-Automatizadas-MiUNE"><img src="./assets/project-4.svg" width="48.5%" alt="Pruebas-Automatizadas-MiUNE" /></a>
-</p>
-
 <div align="center">
 
 <img src="./assets/production.svg" alt="Production systems live architecture" width="100%" />
